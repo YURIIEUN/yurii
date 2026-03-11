@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Puzzle Game | 이벤트</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Open+Sans:wght@800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="bg-pattern"></div>
+
+  <header class="header">
+    <h1 class="game-title">Random Puzzle Game</h1>
+    <p class="subtitle">같은 그림을 찾아보세요!</p>
+  </header>
+
+  <main class="game-container">
+    <div class="stats">
+      <div class="timer-display">
+        <span id="timer" class="timer-value">00:00.000</span>
+      </div>
+    </div>
+
+    <div class="board-wrap">
+      <div class="board-top">
+        <span class="moves-display">이동 <span id="moves">0</span></span>
+        <button id="restart" class="btn-restart" aria-label="새로고침"></button>
+      </div>
+      <div id="game-board" class="game-board"></div>
+    </div>
+
+    <div id="win-modal" class="modal hidden">
+      <div class="modal-content">
+        <div class="confetti"></div>
+        <h2>🎉 축하합니다!</h2>
+        <p>모든 카드를 찾았어요!</p>
+        <p class="final-stats">
+          <span id="final-moves">0</span>번 만에 완료 · <span id="final-time">00:00.000</span>
+        </p>
+        <button id="play-again" class="btn-play">다시 하기</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>이벤트 페이지 · 카드를 클릭해 짝을 맞춰보세요</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
